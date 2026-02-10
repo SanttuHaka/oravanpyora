@@ -1,107 +1,43 @@
-# Oravanpyörä 🐿️
-
 ```
-     ╭─────────────────────────────────────╮
-     │                                     │
-     │    ██████╗ ██████╗  █████╗ ██╗   ██╗│
-     │   ██╔═══██╗██╔══██╗██╔══██╗██║   ██║│
-     │   ██║   ██║██████╔╝███████║██║   ██║│
-     │   ██║   ██║██╔══██╗██╔══██║╚██╗ ██╔╝│
-     │   ╚██████╔╝██║  ██║██║  ██║ ╚████╔╝ │
-     │    ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝  ╚═══╝  │
-     │                                     │
-     │   █████╗ ███╗   ██╗██████╗ ██╗   ██╗│
-     │  ██╔══██╗████╗  ██║██╔══██╗╚██╗ ██╔╝│
-     │  ███████║██╔██╗ ██║██████╔╝ ╚████╔╝ │
-     │  ██╔══██║██║╚██╗██║██╔═══╝   ╚██╔╝  │
-     │  ██║  ██║██║ ╚████║██║        ██║   │
-     │  ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝        ╚═╝   │
-     │                                     │
-     │   ██████╗ ██╗   ██╗ ██████╗ ██████╗ │
-     │   ██╔══██╗╚██╗ ██╔╝██╔═══██╗██╔══██╗│
-     │   ██████╔╝ ╚████╔╝ ██║   ██║██████╔╝│
-     │   ██╔═══╝   ╚██╔╝  ██║   ██║██╔══██╗│
-     │   ██║        ██║   ╚██████╔╝██║  ██║│
-     │   ╚═╝        ╚═╝    ╚═════╝ ╚═╝  ╚═╝│
-     │            ▲                        │
-     ╰────────────┼────────────────────────╯
-                  │
-```
-
-> *Pyöräytä ja katso mitä kohtalo tuo tullessaan!*
-
----
-
-## Mikä ihmeen Oravanpyörä?
-
-**Oravanpyörä** on hauska todo-sovellus, jossa onnenpyörä valitsee seuraavan tehtäväsi puolestasi. Ei enää päätösväsymystä - anna pyörän päättää!
-
-```
-        ▼
-   ╭─────────╮
-  ╱  Siivoa   ╲
- │   Lenkki   │
-  ╲  Kokkaa  ╱
-   ╰─────────╯
-      SPIN!
+  ___                                        _    
+ / _ \ _ __ __ ___   ____ _ _ __  _ __  _   _(__)_ __ __ _ 
+| | | | '__/ _` \ \ / / _` | '_ \| '_ \| | | | | '__/ _` |
+| |_| | | | (_| |\ V / (_| | | | | |_) | |_| | | | | (_| |
+ \___/|_|  \__,_| \_/ \__,_|_| |_| .__/ \__, |_|_|  \__,_|
+                                 |_|    |___/             
 ```
 
 ---
 
-## Ominaisuudet
-
-```
-┌──────────────────────────────────────────┐
-│  🎰  Onnenpyörä tehtävien valintaan      │
-│  🎨  Neobrutalism UI-tyyli               │
-│  🎉  Emoji-confetti juhlat               │
-│  📱  Responsiivinen (mobile + desktop)   │
-│  💾  LocalStorage tallennus              │
-│  📜  Historia valmiille tehtäville       │
-└──────────────────────────────────────────┘
-```
+**Oravanpyörä** on todo-sovellus, jossa onnenpyörä valitsee seuraavan tehtäväsi. Ei enää päätösväsymystä. Tee töitäsi käyttämättä omaa aivokapasiteettia.
 
 ---
 
 ## Tech Stack
 
-```
- Next.js ──────► React 19
-    │
-    ├── Tailwind CSS v4
-    │
-    ├── Shadcn UI + Neobrutalism
-    │
-    ├── Framer Motion
-    │
-    └── Canvas Confetti
-```
+- Next.js 16
+- React 19
+- Tailwind CSS v4
+- Shadcn UI + Neobrutalism
+- Framer Motion
+- Canvas Confetti
 
 ---
 
 ## Käynnistys
 
 ```bash
-# Kloonaa
 git clone https://github.com/SanttuHaka/oravanpyora.git
-
-# Asenna
-cd oravanpyora && npm install
-
-# Käynnistä
+cd oravanpyora
+npm install
 npm run dev
 ```
 
-Avaa **http://localhost:3000** 🚀
+Avaa http://localhost:3000
 
 ---
 
 ## Lisenssi
 
-MIT - Tee mitä haluat! 🐿️
+MIT
 
----
-
-<p align="center">
-  <i>Tehty ❤️ ja ☕ voimalla</i>
-</p>
