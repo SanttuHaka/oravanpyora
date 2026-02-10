@@ -298,10 +298,12 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background font-sans">
       <header className="sticky top-0 z-20 border-b-2 border-border bg-background">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3">
-          <h1 className="font-heading text-xl sm:text-2xl tracking-tight text-foreground">
-            Oravanpyörä
-          </h1>
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
+          <div className="flex">
+            <h1 className="font-heading text-xl sm:text-2xl tracking-tight text-foreground">
+              Oravanpyörä
+            </h1>
+          </div>
           <div className="flex items-center gap-2">
             {/* Mobile: Sheet trigger */}
             <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
@@ -361,6 +363,17 @@ export default function Home() {
                     </div>
                   ))}
                 </div>
+                <p className="text-center text-xs text-muted-foreground/60 pt-2">
+                  Oravanpyörän kärsinyt:{" "}
+                  <a 
+                    href="https://github.com/SanttuHaka" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="underline hover:text-muted-foreground transition-colors"
+                  >
+                    SanttuHaka
+                  </a>
+                </p>
               </DialogContent>
             </Dialog>
           </div>
