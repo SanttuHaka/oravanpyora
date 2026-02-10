@@ -1,8 +1,8 @@
-
+´´´
  ┌─┐┬─┐┌─┐┬  ┬┌─┐┌┐┌┌─┐┬ ┬┌─┐┬─┐┌─┐
  │ │├┬┘├─┤└┐┌┘├─┤│││├─┘└┬┘│ │├┬┘├─┤
  └─┘┴└─┴ ┴ └┘ ┴ ┴┘└┘┴   ┴ └─┘┴└─┴ ┴
-
+´´´
 
 **Oravanpyörä** on todo-sovellus, jossa onnenpyörä valitsee seuraavan tehtäväsi. Ei enää päätösväsymystä. Tee töitäsi käyttämättä omaa aivokapasiteettia.
 
