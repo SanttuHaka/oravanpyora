@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Työ ei olekkaan enää stressaavaa | Oravanpyörä",
+  title: "Mä jokapäivä töitä teen | Oravanpyörä",
   description:
     "To-do-sovellus onnenpyörällä. Ei enää oman aivokapasiteetin käyttöä tehtäväpäätöksiin.",
 };
