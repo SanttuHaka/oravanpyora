@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Oravanpyörä – To-do ja onnenpyörä",
+  title: "Työ ei olekkaan enää stressaavaa | Oravanpyörä",
   description:
-    "To-do -sovellus onnenpyörällä. Pyöräytä ja valitse seuraava tehtävä.",
+    "To-do-sovellus onnenpyörällä. Ei enää oman aivokapasiteetin käyttöä tehtäväpäätöksiin.",
 };
 
 export default function RootLayout({ children }) {
