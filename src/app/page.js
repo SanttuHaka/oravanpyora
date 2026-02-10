@@ -56,6 +56,7 @@ function AddTodoForm({ onSubmit }) {
         id="new-todo"
         ref={inputRef}
         type="text"
+        autoComplete="off"
         placeholder="Mitä pitää tehdä?"
         value={value}
         onChange={(e) => setValue(e.target.value)}
@@ -177,7 +178,7 @@ function TasksPanel({
                     animate={{ opacity: 1 }}
                     className="rounded-base border-2 border-dashed border-border bg-muted/30 py-6 text-center text-sm text-muted-foreground"
                   >
-                    Ei tehtäviä. Lisää yllä.
+                    Ei tehtäviä.
                   </motion.li>
                 ) : (
                   activeTodos.map((task) => (
